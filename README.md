@@ -14,7 +14,6 @@ I build scalable enterprise applications, modern cloud solutions, and clean end-
 ![RAP](https://img.shields.io/badge/ABAP%20RAP-008FD3?style=for-the-badge&logo=sap&logoColor=white)
 ![SAPUI5](https://img.shields.io/badge/SAPUI5%20%2F%20Fiori-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
 ![OData](https://img.shields.io/badge/OData%20V2%2FV4-F0AB00?style=for-the-badge&logo=sap&logoColor=white)
-![SAP CAP](https://img.shields.io/badge/SAP%20CAP-354A5F?style=for-the-badge&logo=sap&logoColor=white)
 
 **Web & Tools**  
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
