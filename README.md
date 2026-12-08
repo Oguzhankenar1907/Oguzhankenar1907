@@ -32,15 +32,6 @@ I build scalable enterprise applications, modern cloud solutions, and clean end-
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Oguzhankenar1907&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Oguzhankenar1907&layout=compact&theme=default&hide_border=true" alt="Top Languages" height="165" />
-</p>
-
----
-
 ### 📫 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/o%C4%9Fuzhan-kenar-88bab1191/)
